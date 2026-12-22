@@ -12,13 +12,13 @@ This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`)
 | Other Airtel / Technicolor STBs | — | ❓ Unverified | Report results if you try |
 
 ### Files in this repo (**Download from the [Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases) section**)
-- `update.zip` — Firmware package for `adb sideload` in recovery 
+- `update.zip` — Firmware package for `adb sideload` in recovery (**ONLY FOR UIW4078ATL model box**)
 - `debloat.py` — One click ADB debloat script
 - `block_domains_win.py` — (Optional Windows script for domain blocking)
 
 ---
 
-## 1. Recovery & Downgrade
+## 1. Recovery & Downgrade (**ONLY FOR UIW4078ATL model box**)
 1. Download `update.zip` from the **[Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases)** section of this repo.
 2. Use a pin to press and hold the **Reset** button on the back of the box to boot into Android Recovery.
 3. Select **Apply update from ADB** and flash `update.zip`:
