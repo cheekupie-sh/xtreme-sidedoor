@@ -18,7 +18,7 @@ This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`)
 
 ---
 
-## 1. Recovery & Downgrade (**ONLY FOR UIW4078ATL model box**)
+## 1. Recovery & Downgrade (**ONLY FOR UIW4078ATL model box NOTE IF YOUR DEVICE IS UPDATED TO 14.48 SKIP THIS STEP**)
 1. Download `update.zip` from the **[Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases)** section of this repo.
 2. Use a pin to press and hold the **Reset** button on the back of the box to boot into Android Recovery.
 3. Select **Apply update from ADB** and flash `update.zip`:
