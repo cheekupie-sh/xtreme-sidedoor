@@ -7,7 +7,7 @@ This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`)
 
 | Model | Variant | Status | Notes |
 | --- | --- | --- | --- |
-| `UIW4078ATL` | Airtel Xstream IPTV1-VT (Android 14) | ✅ Verified | Tested personally |
+| `UIW4078ATL` | Airtel Xstream IPTV1-VT (Android 14) | ✅ Verified | Tested personally, may not work on 14.48 (latest fw)|
 | `IPTV002` | Airtel Xstream IPTV | ⚠️ Unverified | Likely similar, not tested |
 | Other Airtel / Technicolor STBs | — | ❓ Unverified | Report results if you try |
 
