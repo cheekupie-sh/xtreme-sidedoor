@@ -147,8 +147,6 @@ Ways to route the box through filtered DNS:
 5. An authorization prompt will pop up on the TV screen — tick **Always allow from this computer** and click **Allow**. You now have working USB ADB.
 
 > **⚠️ Important Notes:**
-> - Once USB ADB is enabled, **USB keyboards and mouse will stop working** on the box.
-> - **Do NOT turn on USB Host Mode** in Settings, otherwise it can disable ADB.
 > - **Run `debloat.py` before removing your DNS blocking**, otherwise icx and Airtel services can check in and update the box once unfiltered internet is restored.
 
 ---
