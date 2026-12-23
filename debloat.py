@@ -20,20 +20,6 @@ DISABLE_PKGS = [
     "com.firmware.update",
     "com.apps.updater",
     "com.droidlogic.updater",
-    "com.google.android.katniss",
-    "com.google.android.tvrecommendations",
-    "com.google.android.apps.mediashell",
-    "com.google.android.backdrop",
-    "com.android.dreams.basic",
-    "com.android.marvin.talkback",
-    "com.android.feedback",
-    "com.android.tv.feedbackconsent",
-    "com.android.syncadapters.calendar",
-    "com.android.providers.calendar",
-    "com.android.printspooler",
-    "com.android.federatedcompute.services",
-    "com.droidlogic.exoplayer2.demo",
-    "com.droidlogic.streaming.inputsourcetest",
 ]
 
 OTT_UNINSTALL_PKGS = [
@@ -66,7 +52,7 @@ def main():
     print("Setting default launcher...")
     adb(["cmd", "package", "set-home-activity", args.launcher])
 
-    print("Disabling Airtel/ICX/bloat packages...")
+    print("Disabling Airtel/ICX/updater packages...")
     for pkg in DISABLE_PKGS:
         adb(["pm", "disable-user", "--user", "0", pkg])
         adb(["am", "force-stop", pkg])
