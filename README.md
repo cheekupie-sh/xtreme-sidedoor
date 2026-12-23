@@ -155,7 +155,7 @@ Ways to route the box through filtered DNS:
 Once ADB is authorized, run:
 
 ```sh
-# Standard debloat (disables Airtel controllers and icx locks, keeps OTT apps)
+# Standard debloat (disables Airtel updates and icx locks, keeps OTT apps)
 python3 debloat.py
 
 # Also uninstall preloaded OTT apps for user 0
