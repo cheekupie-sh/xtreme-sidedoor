@@ -1,6 +1,6 @@
 # Xtreme Sidedoor for Airtel Xstream IPTV Box (`UIW4078ATL`) — Enable ADB & Debloat Guide
 
-> **Slipping past the greyed door.** On stock firmware, **Install from unknown sources is disabled with no option to turn it on**, and the **USB/ADB debugging toggle is greyed out** in Developer Options. This guide uses an older recovery firmware (`update.zip`), DNS blocking, and two Termux broadcasts to unlock full ADB access and strip out Airtel and icx locks.
+> **Slipping past the greyed door.** On stock firmware, **Install from unknown sources is disabled with no option to turn it on**, and the **USB/ADB debugging toggle is greyed out** in Developer Options. This guide uses DNS blocking and just one Termux broadcast to unlock full ADB access and strip out Airtel and icx locks.
 
 ### Tested Models
 This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`), though I've only tested it on 001 box. If you try it on another model and it works, let me know on Telegram so I can update this table.
@@ -12,20 +12,16 @@ This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`)
 | Other Airtel / Technicolor STBs | — | ❓ Unverified | Report results if you try |
 
 ### Files in this repo (**Download from the [Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases) section**)
-- `update.zip` — Firmware package for `adb sideload` in recovery (**ONLY FOR UIW4078ATL model box**)
+- `update.zip` — Firmware package (**ONLY FOR UIW4078ATL model box**)
 - `debloat.py` — One click ADB debloat script
 - `block_domains_win.py` — (Optional Windows script for domain blocking)
 
 ---
 
-## 1. Recovery & Downgrade (**ONLY FOR UIW4078ATL model box NOTE IF YOUR DEVICE IS UPDATED TO 14.48 SKIP THIS STEP**)
-1. Download `update.zip` from the **[Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases)** section of this repo.
-2. Use a pin to press and hold the **Reset** button on the back of the box to boot into Android Recovery.
-3. Select **Apply update from ADB** and flash `update.zip`:
-   ```sh
-   adb sideload update.zip
-   ```
-4. Run **Wipe data/factory reset** and reboot the box.
+## 1. Reset the box in recovery
+
+1. Use a pin to press and hold the **Reset** button on the back of the box to boot into Android Recovery.
+2. Run **Wipe data/factory reset** and reboot the box.
 
 > **⚠️ WARNING:** After wiping, **do NOT connect the box to the internet** until the domains below are blocked. If it connects to their servers during setup, it will check in and push locks and updates.
 
