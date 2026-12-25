@@ -8,7 +8,7 @@ This guide **may work on other Airtel Xstream IPTV models** too (like `IPTV002`)
 | Model | Variant | Status | Notes |
 | --- | --- | --- | --- |
 | `UIW4078ATL` | Airtel Xstream IPTV1-VT (Android 14) | ✅ Verified | Tested personally, may not work on 14.48 (latest fw)|
-| `ASD-6101SR` | Airtel XstreamlPTV2-SM | ✅ Verified  | Tested |
+| `ASD-6101SR` | Airtel XstreamlPTV2-SM | ✅ Verified  | Tested by 4 people |
 | Other Airtel / Technicolor STBs | — | ❓ Unverified | Report results if you try |
 
 ### Files in this repo (**Download from the [Releases](https://github.com/cheekupie-sh/xtreme-sidedoor/releases) section**)
