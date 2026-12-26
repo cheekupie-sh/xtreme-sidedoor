@@ -134,7 +134,7 @@ Ways to route the box through filtered DNS:
 2. Inside Developer Options, the **USB/ADB debugging** toggle will still be greyed out.
 3. Open **Termux** and run these two commands to unlock it:
    ```sh
-   am broadcast -a oem.intent.action.DEVELOPER_ENABLE --ez toggle_value true
+   am broadcast -a oem.intent.action.DEVELOPER_ENABLE --e toggle_value true
    ```
 4. Connect the box to your laptop via USB and run:
    ```sh
